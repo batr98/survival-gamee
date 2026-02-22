@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Survival</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+<div class="game">
+     <h1>Game on Surviving</h1>
+
+     <div class="stats">
+        <p>Health: <span id="health">100</span></p>
+        <p>Energy: <span id="energy">100</span></p>
+     </div>
+
+     <div id="story">
+        <p>You woke up after a plane crash.</p>
+     </div>
+
+     <div class="choices">
+        <button onclick="choice(1)">Search for food</button>
+        <button onclick="choice(2)">Make a fire</button>
+        <button onclick="choice(3)">Go deep into the forest</button>
+     </div>
+
+     <button id="restart" onclick="restartGame()" style="display:none;">
+        Restart
+     </button>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
